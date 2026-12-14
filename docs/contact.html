@@ -35,13 +35,65 @@
     </nav>
     <main>
         <div class="card">
-            <p>
-                For any inquires, please contact us at <a
-                    href="mailto:unbeatblemgnt@gmail.com"><br>
-                    unbeatblemgnt@gmail.com</a><br>
-                    or if you prefer phone, please call us at <br>
-                    <a href="tel:1-800-555-5555">1-800-555-5555</a><br>
-                    and we will get back to you as soon as possible.
+
+            <h2>Send us a message</h2>
+            <form action="#" method="post">
+                <div class="field">
+                    <label for="fullName">Name</label>
+                    <input type="text" id="fullName" name="fullName" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <fieldset>
+                    <legend>What is your inquiry about?</legend>
+                    <label><input type="radio" name="inquiryType" value="booking" checked> Booking a show</label>
+                    <label><input type="radio" name="inquiryType" value="press"> Press</label>
+                    <label><input type="radio" name="inquiryType" value="general"> General question</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>What would you like to hear about?</legend>
+                    <label><input type="checkbox" name="updates" value="shows"> Upcoming shows</label>
+                    <label><input type="checkbox" name="updates" value="album"> Album news</label>
+                    <label><input type="checkbox" name="updates" value="merch"> Merch drops</label>
+                </fieldset>
+
+                <div class="field">
+                    <label for="source">How did you hear about us?</label>
+                    <select id="source" name="source">
+                        <option value="">Choose one</option>
+                        <option value="friend">A friend</option>
+                        <option value="show">At a show</option>
+                        <option value="online">Online</option>
+                        <option value="other">Somewhere else</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <button type="submit">Send message</button>
+            </form>
+        </div>
+        <div class="card" id="testimonialVideo">
+            <h2>Who will you be talking to?</h2>
+            <p id="staff">
+                <img src="media/Zach.png">
+                Zach is the lead product manager and will be the one to respond to your inquiries. He has been with Unbeatable for 3 years and is very excited to help you out!
+            </p>
+            <p id="staff">
+                <img src="media/Logan.png">
+                Logan is the lead designer and will be the one to respond to your for anything about the latest Unbeatable news. He has been with Unbeatable for 2 years and is pumped!
+            </p>
+            <p id="staff">
+                <img src="media/Xavier.png">
+                Xavier is the Social Media Manager and will be the one to respond to your inquiries about Unbeatable's social media. He has been with Unbeatable for 1 year.
             </p>
         </div>
     </main>

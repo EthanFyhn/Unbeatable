@@ -46,6 +46,56 @@
             <p>Located just off the northern highway, the field is a great place to ensure H.A.R.M. get get us
                 . Capacity is... uhm how do i say this, it's a field so unlimited guests.
         </div>
+        <div class="card venues">
+            <img src="./media/trainStation.png" alt="View of the train station">
+            <h2>The Train Station</h2>
+            <p>Located in the heart of town, the train station is a great place to catch a show. With a capacity of 1000
+                people, it is the perfect size for a large concert experience.</p>
+        </div>
+        <div id="venueTable" class="card venues">
+            <table>
+                <tr>
+                    <th>Venue</th>
+                    <th>Location</th>
+                    <th>Capacity</th>
+                </tr>
+                <tr>
+                    <td>The Lighthouse</td>
+                    <td>Just outside of town</td>
+                    <td>500</td>
+                </tr>
+                <tr>
+                    <td>A Field</td>
+                    <td>Just off the northern highway</td>
+                    <td>Unlimited</td>
+                </tr>
+                <tr>
+                    <td>The Train Station</td>
+                    <td>In the heart of town</td>
+                    <td>1000</td>
+                </tr>
+            </table>
+            <form>
+                <label for="venueSelect">Select a venue:</label>
+                <select id="venueSelect" name="venueSelect">
+                    <option value="lighthouse">The Lighthouse</option>
+                    <option value="field">A Field</option>
+                    <option value="trainStation">The Train Station</option>
+                </select>
+                <label for="name" placeholder="Jane Doe">Name:</label>
+                <input type="text" id="name" name="name">
+
+                <label for="email" placeholder="jane.doe@example.com">Email:</label>
+                <input type="email" id="email" name="email">
+
+                <label for="phoneNumber" id="phoneNumber" placeholder="(123) 456-7890">Phone Number:</label>
+                <input type="tel" id="phoneNumber" name="phoneNumber">
+
+                <input type="submit" value="Submit">
+            </form>
+        </div>
+
+
     </main>
     <footer>
         <ul class="navLinks navBottom">
